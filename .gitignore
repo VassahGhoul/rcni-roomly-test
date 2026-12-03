@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+artifacts/
+.playwright/
+.pytest_cache/
+!artifacts/junit.xml
